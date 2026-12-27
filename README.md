@@ -90,5 +90,5 @@ hand-calculated examples, and copies that must not change the answer.
 I needed this in my own research on gold: see [gold-research-notes](https://github.com/mehran-hashemi-quant/gold-research-notes).
 This repository is a clean, separate version with synthetic data. It contains no market data and no strategy.
 
-Built by Mehran Hashemi with AI coding assistance (Claude).
+Mehran Hashemi.
 MIT licence. Not financial advice.
