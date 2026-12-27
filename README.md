@@ -1,3 +1,4 @@
+![backtest-luck-test](social_v2_backtest-luck-test.jpg)
 # Backtest luck test
 
 [![tests](https://github.com/mehran-hashemi-quant/backtest-luck-test/actions/workflows/tests.yml/badge.svg)](https://github.com/mehran-hashemi-quant/backtest-luck-test/actions/workflows/tests.yml)
